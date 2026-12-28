@@ -1,0 +1,24 @@
+  t.extractall(RAW)
+[    24s] data downloaded
+[   159s] processed data built
+[   160s] apps hash f2de0dc85999b391 MATCH
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795795468.789661     742 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[   284s] apps 2000 GPU [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')] histogram test {'cold_rate_mean_%': 8.23, 'waste_vs_base_%': 87.43}
+[   284s] configs 6 already done 0
+W0000 00:00:1795795605.757852     742 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+I0000 00:00:1795795605.759731     742 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13757 MB memory:  -> device: 0, name: Tesla T4, pci bus id: 0000:00:04.0, compute capability: 7.5
+W0000 00:00:1795795608.455501     742 cpu_allocator_impl.cc:82] Allocation of 1536000000 exceeds 10% of free system memory.
+W0000 00:00:1795795610.120476     742 cpu_allocator_impl.cc:82] Allocation of 1536000000 exceeds 10% of free system memory.
+I0000 00:00:1795795613.319318    1995 cuda_dnn.cc:461] Loaded cuDNN version 92800
+W0000 00:00:1795795624.102513     742 cpu_allocator_impl.cc:82] Allocation of 383990400 exceeds 10% of free system memory.
+W0000 00:00:1795795857.209555     742 cpu_allocator_impl.cc:82] Allocation of 530841600 exceeds 10% of free system memory.
+W0000 00:00:1795795857.808407     742 cpu_allocator_impl.cc:82] Allocation of 530841600 exceeds 10% of free system memory.
+[   740s] LSTM + yday_ahead + day2         seed=1 ep=25 vl=0.1683 AUC=0.9889 cold=0.86% p75=0.15% waste=72.1 (249+183s)
+[  1164s] LSTM                             seed=1 ep=25 vl=0.1748 AUC=0.9881 cold=1.04% p75=0.17% waste=79.2 (247+157s)
+[  1615s] LSTM + yday_ahead + day2         seed=2 ep=25 vl=0.1696 AUC=0.9894 cold=0.95% p75=0.17% waste=66.2 (251+178s)
+[  2053s] LSTM                             seed=2 ep=25 vl=0.1731 AUC=0.9889 cold=1.27% p75=0.28% waste=70.1 (259+158s)
+[  2521s] LSTM + yday_ahead + day2         seed=3 ep=25 vl=0.1671 AUC=0.9891 cold=0.90% p75=0.17% waste=65.8 (260+187s)
+[  2940s] LSTM                             seed=3 ep=25 vl=0.1730 AUC=0.9888 cold=1.35% p75=0.30% waste=68.8 (245+153s)
+[  2940s] ALL DONE

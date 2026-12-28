@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/
+data/*.tar.xz
+*.zip
+dist/
+data/raw2021/
+
+# 크기가 큰 예측 결과 (노트북·Colab 코드로 다시 생성)
+data/processed/**/pred_*.npy
+
+# 과제 제출용 파일
+/report/
+make_submission.py

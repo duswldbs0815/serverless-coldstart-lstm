@@ -1,0 +1,11 @@
+# 맥(로컬) 실행 환경: Python 3.9.6 + 아래 패키지
+# 모델 학습은 Google Colab(T4 GPU, TensorFlow 2.21.0)에서 했다. Colab 기본 환경이면 추가 설치 없이 실행된다.
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4
+scikit-learn==1.6.1
+tensorflow==2.20.0
+keras==3.10.0
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==6.31.0

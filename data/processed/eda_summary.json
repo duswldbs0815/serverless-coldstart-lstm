@@ -1,0 +1,89 @@
+{
+ "unique_functions": 72359,
+ "unique_apps": 24274,
+ "total_invocations": 12495810846,
+ "functions_all_14_days": 28859,
+ "apps_all_14_days": 13057,
+ "band_table": [
+  {
+   "band": "busy",
+   "apps": 3430,
+   "apps_%": 14.1,
+   "invocations_%": 91.37
+  },
+  {
+   "band": "rare",
+   "apps": 6401,
+   "apps_%": 26.4,
+   "invocations_%": 0.01
+  },
+  {
+   "band": "target",
+   "apps": 14443,
+   "apps_%": 59.5,
+   "invocations_%": 8.62
+  }
+ ],
+ "trigger_table": [
+  {
+   "trigger": "event",
+   "functions": 1857,
+   "invocations_%": 30.93
+  },
+  {
+   "trigger": "http",
+   "functions": 30285,
+   "invocations_%": 22.51
+  },
+  {
+   "trigger": "orchestration",
+   "functions": 5730,
+   "invocations_%": 1.4
+  },
+  {
+   "trigger": "others",
+   "functions": 2359,
+   "invocations_%": 0.07
+  },
+  {
+   "trigger": "queue",
+   "functions": 10557,
+   "invocations_%": 42.47
+  },
+  {
+   "trigger": "storage",
+   "functions": 1605,
+   "invocations_%": 0.78
+  },
+  {
+   "trigger": "timer",
+   "functions": 19966,
+   "invocations_%": 1.83
+  }
+ ],
+ "idle_gap_table": [
+  {
+   "band": "target",
+   "gaps": 5621725,
+   "median_gap_min": 4.0,
+   "share_gap>10min_%": 6.9
+  },
+  {
+   "band": "busy",
+   "gaps": 5414161,
+   "median_gap_min": 1.0,
+   "share_gap>10min_%": 0.1
+  },
+  {
+   "band": "rare",
+   "gaps": 3993,
+   "median_gap_min": 1440.0,
+   "share_gap>10min_%": 98.9
+  }
+ ],
+ "selected_apps": {
+  "target": 2000,
+  "busy": 300,
+  "rare": 300
+ }
+}
